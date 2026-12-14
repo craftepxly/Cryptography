@@ -1,0 +1,5 @@
+## Flag
+
+```
+academy{tw0_1$_pr!m39cf1fb4f}
+```
